@@ -1,0 +1,11 @@
+{
+  "name": "Block audio description",
+  "enabled": true,
+  "required": [],
+  "ignored": [
+    "/(?<![a-z0-9])(?:audio[ ._-]*(?:descriptions?|described|descriptive)|(?:described|descriptive)[ ._-]*(?:audio|video))(?![a-z0-9])/i"
+  ],
+  "indexerId": 0,
+  "tags": [],
+  "excludedTags": []
+}
